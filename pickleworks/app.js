@@ -33,7 +33,7 @@
       el.classList.add("is-pending");
       el.setAttribute("aria-disabled", "true");
       el.href = "#notice";
-      el.textContent = "오픈 준비 중 · 곧 구매 링크 공개";
+      el.textContent = "심사 진행 중 · 곧 구매 열림";
     }
   });
 
