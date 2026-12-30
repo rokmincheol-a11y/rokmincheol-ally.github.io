@@ -9,9 +9,9 @@
 // https:// 로 시작하는 주소만 적용됩니다.
 
 const CHECKOUT_URLS = {
-  budget: "",
-  moving: "",
-  bundle: ""
+  budget: "https://kmong.com/gig/984527",
+  moving: "https://kmong.com/gig/984648",
+  bundle: "https://kmong.com/gig/984720"
 };
 
 // app.js에서 읽을 수 있도록 window에도 올려 둡니다.
