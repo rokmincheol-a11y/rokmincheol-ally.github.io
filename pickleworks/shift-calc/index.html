@@ -824,6 +824,35 @@
       transform: translateY(-1px);
     }
 
+    .cta-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 520px) {
+      .cta-actions {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .cta-actions .cta-btn {
+      padding-inline: 12px;
+      font-size: 0.92rem;
+    }
+
+    .cta-btn--sub {
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      border: 1.5px solid rgba(255, 255, 255, 0.6);
+      box-shadow: none;
+    }
+
+    .cta-btn--sub:hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: rgba(255, 255, 255, 0.85);
+    }
+
     .cta-note {
       margin: 9px 0 0 !important;
       font-size: 0.74rem !important;
@@ -1107,10 +1136,15 @@
     <span class="cta-eyebrow">피클웍스 3호 · Google Sheets 자동화</span>
     <h2>한 달치 근무표 복붙하고,<br>야간휴게 차감까지 자동으로 계산하려면?</h2>
     <p>날짜별 D/E/N·연장·휴일 입력부터 야간휴게 보정, 월별 예상 수당 요약까지 한 번에 정리되는 시트를 확인해 보세요.</p>
-    <a class="cta-btn" href="https://www.latpeed.com/products/GqTlK" target="_blank" rel="noopener">
-      전체 월별 근무표·야간휴게 보정 자동 시트 보기(9,900원)
-    </a>
-    <p class="cta-note">새 탭에서 Latpeed 상품 안내 페이지로 이동합니다.</p>
+    <div class="cta-actions">
+      <a class="cta-btn" href="https://kmong.com/gig/997028" target="_blank" rel="noopener noreferrer">
+        크몽에서 보기 · 10,000원
+      </a>
+      <a class="cta-btn cta-btn--sub" href="https://www.latpeed.com/products/GqTlK" target="_blank" rel="noopener noreferrer">
+        래피드에서 보기 · 9,900원
+      </a>
+    </div>
+    <p class="cta-note">새 탭에서 크몽·래피드 상품 안내 페이지로 이동합니다.</p>
   </section>
 
 </main>
